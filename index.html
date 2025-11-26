@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aahaa Bakehouse and Patisserie</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Nunito&family=Quicksand&display=swap" rel="stylesheet" />
+<style>
+  /* Color Palette */
+  :root {
+    --background: #FAF3E7;
+    --blush-pink: #F7CAC9;
+    --mint-green: #D5E8D4;
+    --pastel-yellow: #FEF9E7;
+    --mocha-brown: #D9C3B3;
+    --accent-brown: #A17455;
+  }
+
+  body {
+    background-color: var(--background);
+    font-family: 'Quicksand', 'Montserrat', 'Nunito', sans-serif;
+    color: var(--accent-brown);
+    margin: 0;
+    padding: 0 1rem;
+  }
+
+  header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+    background-color: var(--background);
+  }
+
+  header img.logo {
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto 3rem;
+  }
+
+  .about {
+    background-color: var(--pastel-yellow);
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: var(--accent-brown);
+    box-shadow: 0 2px 8px rgba(161, 116, 85, 0.15);
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .gallery-item {
+    border: 2px solid var(--mocha-brown);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(213, 232, 212, 0.4);
+    background-color: var(--background);
+    text-align: center;
+    padding: 0.75rem;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 2px 6px rgba(161, 116, 85, 0.2);
+  }
+
+  .gallery-item figcaption {
+    margin-top: 0.6rem;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--accent-brown);
+  }
+
+  .order-button-container {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .order-button {
+    background-color: var(--mint-green);
+    color: var(--mocha-brown);
+    border: none;
+    padding: 1rem 2.5rem;
+    font-size: 1.3rem;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(213, 232, 212, 0.8);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .order-button:hover {
+    background-color: var(--pastel-yellow);
+    color: var(--accent-brown);
+  }
+
+  footer {
+    background-color: var(--mocha-brown);
+    color: var(--background);
+    text-align: center;
+    padding: 1rem 1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Aahaa Bakehouse and Patisserie Logo" class="logo" />
+  </header>
+  <main>
+    <section class="about">
+      <p>Aahaa Bakehouse and Patisserie, located in the heart of JP Nagar, Bengaluru, brings an artisanal touch to home-baked sweets and savories. Managed by Savita—a certified baker celebrated for her irresistible buns and brownies—Aahaa was founded to share her signature delicacies with more dessert lovers. From gooey brownies to fluffy cream buns and unique treats like Korean cheese garlic buns, every creation is baked fresh to delight both sweet and savory cravings. Scroll down to place your order and treat yourself to something truly aahaa-worthy.</p>
+    </section>
+    <section class="gallery" aria-label="Dessert Gallery">
+      <figure class="gallery-item">
+        <img src="brownies.jpg" alt="Brownies" />
+        <figcaption>Brownies</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="cream_buns.jpg" alt="Cream buns" />
+        <figcaption>Cream buns</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="korean_cheese_garlic_buns.jpg" alt="Korean cheese garlic buns" />
+        <figcaption>Korean cheese garlic buns</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="cakes.jpg" alt="Cakes" />
+        <figcaption>Cakes</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="cupcakes_tarts.jpg" alt="Cupcakes and tarts" />
+        <figcaption>Cupcakes & Tarts</figcaption>
+      </figure>
+    </section>
+    <div class="order-button-container">
+      <a href="https://forms.gle/MmWsC62r2LafQm2a6" target="_blank" rel="noopener" class="order-button">Click Here to Order</a>
+    </div>
+  </main>
+  <footer>
+    Baked with love in Bengaluru. For custom orders & bulk requests, contact us directly.
+  </footer>
+</body>
+</html>
